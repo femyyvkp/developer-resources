@@ -1,31 +1,60 @@
-🚀 My Developer Journey
+📚 Developer Resources
 
-Welcome to my 30-day developer challenge!
+Welcome to my developer learning hub!
 
-About Me
+This repository contains organized notes, important concepts, and learning resources related to my BCA specialization in Artificial Intelligence, Cloud Computing and DevOps.
 
-I am a BCA student specializing in Artificial Intelligence, Cloud Computing and DevOps.
+📂 Learning Topics
 
-Day 1 – GitHub Setup
+🐍 Python
 
-Completed Activities
+* Python Basics
+* Variables and Data Types
+* Conditions and Loops
+* Functions
+* Lists and Dictionaries
+* Object-Oriented Programming
 
-* Created my GitHub developer profile.
-* Started my Python programming repository.
-* Created a developer resources repository.
-* Organized learning folders.
-* Uploaded my first Python program.
+🤖 Artificial Intelligence
 
-Technologies I’m Exploring
+* Introduction to AI
+* Machine Learning
+* Deep Learning
+* Neural Networks
+* Natural Language Processing
+* Computer Vision
 
-* Python
-* Artificial Intelligence
-* Cloud Computing
-* DevOps
+☁️ Cloud Computing
+
+* Introduction to Cloud Computing
+* IaaS, PaaS and SaaS
+* AWS, Azure and Google Cloud
+* Virtual Machines
+* Cloud Storage
+* Cloud Security
+
+⚙️ DevOps
+
+* Introduction to DevOps
+* Linux Basics
 * Git and GitHub
+* Docker
+* Kubernetes
+* CI/CD
+* GitHub Actions
 
-My Goal
+🔧 Git & GitHub
 
-To become a skilled developer by learning consistently, building practical projects and contributing to open source.
+* Git Fundamentals
+* Repository Management
+* Branching and Merging
+* Commits and Pull Requests
+* Collaboration
 
-Day 1: Building the foundation. 💻
+🎯 Purpose
+
+To build a strong technical foundation, improve my programming skills and prepare for real-world development projects.
+
+⸻
+
+Learning • Practising • Building • Growing 🚀
