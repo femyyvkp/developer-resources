@@ -1,22 +1,31 @@
-# developer-resources
-My AI, Cloud Computing and DevOps learning resources
-Python Programming 🐍
+🚀 My Developer Journey
 
-My Python learning journey.
+Welcome to my 30-day developer challenge!
 
-Topics to Learn
+About Me
 
-* Introduction to Python
-* Variables and Data Types
-* Operators
-* Conditional Statements
-* Loops
-* Functions
-* Lists and Tuples
-* Dictionaries
-* Object-Oriented Programming
-* File Handling
+I am a BCA student specializing in Artificial Intelligence, Cloud Computing and DevOps.
 
-Goal
+Day 1 – GitHub Setup
 
-Build strong Python programming skills through daily practice.
+Completed Activities
+
+* Created my GitHub developer profile.
+* Started my Python programming repository.
+* Created a developer resources repository.
+* Organized learning folders.
+* Uploaded my first Python program.
+
+Technologies I’m Exploring
+
+* Python
+* Artificial Intelligence
+* Cloud Computing
+* DevOps
+* Git and GitHub
+
+My Goal
+
+To become a skilled developer by learning consistently, building practical projects and contributing to open source.
+
+Day 1: Building the foundation. 💻
